@@ -1,0 +1,5 @@
+name: DeathTotem
+version: 1.0.0
+main: dev.deathtotem.DeathTotemPlugin
+api-version: '1.21'
+description: Stores a player's items in a floating glowing totem on death.
